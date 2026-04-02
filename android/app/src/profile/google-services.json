@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "479418930676",
+    "project_id": "fitnes-pro-2026",
+    "storage_bucket": "fitnes-pro-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479418930676:android:513c7b1a681e951ef695a1",
+        "android_client_info": {
+          "package_name": "com.Fitnes.fitnespro2026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBANVaWcYDsPvfzPqNh9n8tdY4CH3_DPfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

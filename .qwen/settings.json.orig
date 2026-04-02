@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\Users\\nout.plus\\Downloads\\Telegram Desktop/**)"
+    ]
+  }
+}

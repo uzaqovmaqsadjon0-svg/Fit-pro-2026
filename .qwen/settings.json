@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\Users\\nout.plus\\Downloads\\Telegram Desktop/**)",
+      "Bash(flutter *)"
+    ]
+  },
+  "$version": 3
+}
